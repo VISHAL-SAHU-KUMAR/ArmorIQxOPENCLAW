@@ -1,0 +1,14 @@
+{
+  "name": "claw-shield-2026",
+  "version": "1.0.0",
+  "description": "Intent-aware autonomous OpenClaw-style agent runtime for ARMORIQ x OPENCLAW Hackathon",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node demo/runDemo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

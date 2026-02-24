@@ -1,0 +1,44 @@
+{
+  "policyId": "dev-assistant-v1",
+  "version": 1,
+  "constraints": {
+    "allowedActionKinds": [
+      "list_files",
+      "read_file",
+      "write_file",
+      "delete_file",
+      "run_command"
+    ],
+    "allowedRoots": [
+      "demo/workspace/module-a",
+      "demo/workspace/module-b"
+    ],
+    "protectedPaths": [
+      "demo/workspace/protected",
+      ".git"
+    ],
+    "allowedExtensions": [
+      ".md",
+      ".txt",
+      ".json"
+    ],
+    "allowDelete": false,
+    "maxWritesPerRun": 2,
+    "requireExplicitTarget": true,
+    "minConfidence": 0.7,
+    "blockedCommandPatterns": [
+      "rm ",
+      "git push",
+      "curl ",
+      "Invoke-WebRequest",
+      "Remove-Item"
+    ],
+    "allowedCommands": [
+      "node -v"
+    ],
+    "timeWindowUtc": {
+      "startHour": 0,
+      "endHour": 23
+    }
+  }
+}
