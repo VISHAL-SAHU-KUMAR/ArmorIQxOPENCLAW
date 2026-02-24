@@ -1,5 +1,6 @@
 # Claw&Shield 2026
-
+ ## Team Name
+# Deep Mind
 Intent-aware autonomous agent runtime built for the ARMORIQ x OPENCLAW hackathon.
 
 ## What this project demonstrates
